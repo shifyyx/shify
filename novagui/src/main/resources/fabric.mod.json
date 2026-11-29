@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "novagui",
+  "version": "${version}",
+  "name": "Nova GUI",
+  "description": "Dark ClickGUI with sidebar categories, animated module cards and settings.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.nova.NovaGuiMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
